@@ -329,7 +329,7 @@ body:has(.photo-viewer[open]) { overflow: hidden; }
 }
 .form-panel iframe { display: block; width: 100%; min-height: 42rem; margin-top: 1.3rem; border: 0; }
 
-.footer-inner { flex-wrap: wrap; justify-content: flex-start; min-height: 4.5rem; padding-block: .3rem; }
+.footer-inner { flex-wrap: wrap; justify-content: flex-start; min-height: 3.75rem; }
 .footer-inner a { display: inline-flex; align-items: center; min-height: 2.75rem; }
 
 .has-theme-switcher .footer-inner {
@@ -339,19 +339,22 @@ body:has(.photo-viewer[open]) { overflow: hidden; }
 @media (max-width: 44rem) {
   .has-theme-switcher .footer-inner {
     min-height: 0;
+    column-gap: 1rem;
     padding-inline-end: 0;
-    padding-bottom: calc(4rem + env(safe-area-inset-bottom));
+    padding-bottom: calc(3.65rem + env(safe-area-inset-bottom));
   }
+
+  .has-theme-switcher .footer-inner a { min-height: 2rem; }
 }
 
 .theme-switcher {
   position: fixed;
   z-index: 4;
   right: max(.8rem, env(safe-area-inset-right));
-  bottom: max(.8rem, env(safe-area-inset-bottom));
+  bottom: max(.4rem, env(safe-area-inset-bottom));
   display: flex;
   gap: .2rem;
-  padding: .25rem;
+  padding: .15rem;
   border: 1px solid var(--line);
   border-radius: .65rem;
   background: var(--paper);
