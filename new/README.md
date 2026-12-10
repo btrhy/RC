@@ -20,7 +20,7 @@ From this directory, run:
 python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
-Open [http://localhost:8000](http://localhost:8000). Use the floating theme buttons to switch between Field (split layout), Studio (centred layout and project cards), Blueprint (framed sections), Timber (inset panels), and Basalt (image-led layout). The current choice carries across pages in the same browser.
+Open [http://localhost:8000](http://localhost:8000). Each page loads in Basalt (image-led layout). Use the floating buttons to preview Field (split layout), Studio (centred layout and project cards), Blueprint (framed sections), or Timber (inset panels).
 
 ## Add project content
 
