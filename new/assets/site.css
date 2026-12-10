@@ -99,7 +99,6 @@ h1, h2 {
   text-wrap: balance;
 }
 
-h1 span { color: var(--accent); }
 .hero-copy, .page-intro, .project-copy, .form-panel {
   min-width: 0;
   container-type: inline-size;
@@ -330,10 +329,20 @@ body:has(.photo-viewer[open]) { overflow: hidden; }
 }
 .form-panel iframe { display: block; width: 100%; min-height: 42rem; margin-top: 1.3rem; border: 0; }
 
-.footer-inner { flex-wrap: wrap; justify-content: flex-start; min-height: 5rem; padding-block: .7rem; }
+.footer-inner { flex-wrap: wrap; justify-content: flex-start; min-height: 4.5rem; padding-block: .3rem; }
 .footer-inner a { display: inline-flex; align-items: center; min-height: 2.75rem; }
 
-.has-theme-switcher { padding-bottom: calc(4.5rem + env(safe-area-inset-bottom)); }
+.has-theme-switcher .footer-inner {
+  padding-inline-end: calc(22rem + env(safe-area-inset-right));
+}
+
+@media (max-width: 44rem) {
+  .has-theme-switcher .footer-inner {
+    min-height: 0;
+    padding-inline-end: 0;
+    padding-bottom: calc(4rem + env(safe-area-inset-bottom));
+  }
+}
 
 .theme-switcher {
   position: fixed;
